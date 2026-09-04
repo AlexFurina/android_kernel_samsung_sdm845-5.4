@@ -601,7 +601,7 @@
 		reg = <0 0x8bf00000 0 0x500000>;
 	};
 
-	pil_ipa_fw_mem: ips_fw_region@8c400000 {
+	pil_ipa_fw_mem: ipa_fw_region@8c400000 {
 		compatible = "removed-dma-pool";
 		no-map;
 		reg = <0 0x8c400000 0 0x10000>;
@@ -619,7 +619,7 @@
 		reg = <0 0x8c415000 0 0x2000>;
 	};
 
-	pil_adsp_mem: adsp_region@8c500000 {
+	pil_adsp_mem: pil_adsp_region@8c500000 {
 		compatible = "removed-dma-pool";
 		no-map;
 		reg = <0 0x8c500000 0 0x1a00000>;
@@ -655,7 +655,7 @@
 		reg = <0 0x96500000 0 0x200000>;
 	};
 
-	pil_slpi_mem: slpi_region@96700000 {
+	pil_slpi_mem: pil_slpi_region@96700000 {
 		compatible = "removed-dma-pool";
 		no-map;
 		reg = <0 0x96700000 0 0x1400000>;
