@@ -733,11 +733,6 @@
 	ranges = <0 0 0 0xffffffff>;
 	compatible = "simple-bus";
 
-	pil_mdata_buf_dev {
-		compatible = "_dummy_";
-		memory-region = <&pil_mdata_buf_mem>;
-	};
-
 	intc: interrupt-controller@17a00000 {
 		compatible = "arm,gic-v3";
 		#interrupt-cells = <3>;
