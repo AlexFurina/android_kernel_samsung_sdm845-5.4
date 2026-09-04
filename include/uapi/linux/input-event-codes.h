@@ -657,6 +657,7 @@
 #define KEY_ONSCREEN_KEYBOARD		0x278
 
 #define KEY_DEX_ON			0x2bd
+#define KEY_WINK			0x2bf	/* Intelligence Key */
 
 #define BTN_TRIGGER_HAPPY		0x2c0
 #define BTN_TRIGGER_HAPPY1		0x2c0
